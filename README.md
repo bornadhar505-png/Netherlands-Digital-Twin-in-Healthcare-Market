@@ -1,1 +1,0 @@
-# Netherlands-Digital-Twin-in-Healthcare-Market
